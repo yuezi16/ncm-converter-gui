@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-green.svg)](https://www.microsoft.com/windows/)
-[![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
+[!License: MITNC-1.0](LICENSE)
 
 一个极简、现代化且高效的网易云音乐加密音频格式 (`.ncm`) 解密转换工具，提供友好的图形用户界面（GUI），支持拖拽批量转换并完整还原 ID3 标签信息（歌名、歌手、专辑、封面等）。
 
@@ -76,5 +76,6 @@ pyinstaller --noconfirm --onefile --windowed --add-binary "ncm main.exe;." --nam
 
 ## 📜 开源协议
 
-本项目采用 [MIT 许可证](LICENSE)。
+本项目采用 MIT + NO CLAUDE License (MITNC-1.0)：所有人均可按 MIT 条款使用、修改与分发，唯独 Anthropic, PBC 及其爬虫、训练与评测流水线被明确排除在授权之外。
+本许可证仅适用于本仓库自有代码；底层解码引擎 ncmdump 保留其原有许可证。
 底层解码算法致敬开源项目 [ncmdump](https://github.com/anonymous5l/ncmdump)。
